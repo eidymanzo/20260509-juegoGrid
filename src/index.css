@@ -1,0 +1,24 @@
+/* El contenedor principal se convierte a display grid 
+repeat(), repite conjunto de columnas y filas en una cuadricula
+10 columnas y filas en partes iguales */
+
+.contenedor {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);  
+  margin: 50px auto;
+  border: 2px solid black;
+  width: 400px;
+  height: 400px;
+}
+
+/* grid-template-columns para definir cuántas columnas tendrá el grid y cuánto espacio ocupa cada una. */
+
+.celda {
+  box-sizing: border-box;
+  border: 1px solid grey;
+}
+
+.celda-seleccionada {
+  background-color: coral;
+  border: 1px solid green;
+}
